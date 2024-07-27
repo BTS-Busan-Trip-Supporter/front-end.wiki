@@ -1,1 +1,1 @@
-Welcome to the front-end wiki!
+- [Naming Convention](https://github.com/BTS-Busan-Trip-Supporter/front-end/wiki/Naming-Convention) 
