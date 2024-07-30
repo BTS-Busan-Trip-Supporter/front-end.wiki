@@ -2,7 +2,7 @@
 
 ## Commit Convention
 
-- 커밋할 때 헤더에 아래 내용을 작성하고 전반적인 내용을 간단하게 작성합니다. 또는 이슈로 등록이 되어있다면 이슈 번호를 함께 작성합니다. 필요에 따라, Pull Request 번호도 함께 작성합니다.
+- 커밋할 때 헤더에 아래 내용을 작성하고 전반적인 내용을 간단하게 작성합니다.
 - **`feat`**: 새로운 기능 추가
 - **`fix`**: 버그 수정
 - **`docs`**: 문서 수정
@@ -13,9 +13,9 @@
 - **`comment`**: 주석 추가 및 수정
 
 ``` plaintext
-git commit -m "feat: add some function (#1)"
+git commit -m "feat: add some function"
 
-git commit -m "commit-type: [message] [issue number]
+git commit -m "commit-type: [message]"
 ```
 
 ## Branch Naming Convention
