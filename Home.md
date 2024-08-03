@@ -1,1 +1,1 @@
-- [Naming Convention](https://github.com/BTS-Busan-Trip-Supporter/front-end/wiki/Naming-Convention) 
+- [Convention](https://github.com/BTS-Busan-Trip-Supporter/front-end/wiki/Convention) 
